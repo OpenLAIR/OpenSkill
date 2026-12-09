@@ -1,13 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
+message: "If you use OpenSkill, please cite the EMNLP 2026 paper below."
 title: "OpenSkill: Open-World Self-Evolution for LLM Agents"
-type: article
-year: 2026
-url: "https://arxiv.org/abs/2606.06741"
+type: software
+license: Apache-2.0
+url: "https://openlair.github.io/openskill/"
 repository-code: "https://github.com/OpenLAIR/OpenSkill"
-identifiers:
-  - type: url
-    value: "https://arxiv.org/abs/2606.06741"
 authors:
   - { given-names: Zhiling, family-names: Yan }
   - { given-names: Dingjie, family-names: Song }
@@ -20,3 +17,32 @@ authors:
   - { given-names: Ran, family-names: Xu }
   - { given-names: Xiang, family-names: Li }
   - { given-names: Lichao, family-names: Sun }
+preferred-citation:
+  type: conference-paper
+  title: "OpenSkill: Open-World Self-Evolution for LLM Agents"
+  authors:
+    - { given-names: Zhiling, family-names: Yan }
+    - { given-names: Dingjie, family-names: Song }
+    - { given-names: Hanrong, family-names: Zhang }
+    - { given-names: Wei, family-names: Liang }
+    - { given-names: Yuxuan, family-names: Zhang }
+    - { given-names: Yutong, family-names: Dai }
+    - { given-names: Lifang, family-names: He }
+    - { given-names: "Philip S.", family-names: Yu }
+    - { given-names: Ran, family-names: Xu }
+    - { given-names: Xiang, family-names: Li }
+    - { given-names: Lichao, family-names: Sun }
+  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  year: 2026
+  month: 10
+  start: 25602
+  end: 25618
+  doi: "10.18653/2026.emnlp-main.1118"
+  url: "https://aclanthology.org/2026.emnlp-main.1118/"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2606.06741"
+      description: "arXiv preprint DOI"
+    - type: url
+      value: "https://arxiv.org/abs/2606.06741"
+      description: "arXiv preprint"

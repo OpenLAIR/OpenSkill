@@ -7,6 +7,7 @@
 *An agent that builds both its skills and its own verification signals from scratch — using only a task prompt and open-world resources, with **no target-task supervision**.*
 
 [![Website](https://img.shields.io/badge/🌐_Website-openlair.github.io/openskill-2f64b3)](https://openlair.github.io/openskill/)
+[![EMNLP 2026](https://img.shields.io/badge/EMNLP_2026-ACL_Anthology-1f6feb)](https://aclanthology.org/2026.emnlp-main.1118/)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.06741-b31b1b)](https://arxiv.org/abs/2606.06741)
 [![Hugging Face Papers](https://img.shields.io/badge/🤗_HF_Papers-2606.06741-ffcc4d)](https://huggingface.co/papers/2606.06741)
 [![Code](https://img.shields.io/badge/💻_Code-repository-2f8c5b)](https://github.com/OpenLAIR/OpenSkill)
@@ -18,7 +19,7 @@
 
 ## 📰 News
 
-- **2026/08** 🎉 OpenSkill is accepted by **EMNLP 2026**!
+- **2026/08** 🎉 OpenSkill is accepted by [**EMNLP 2026**](https://aclanthology.org/2026.emnlp-main.1118/)!
 - **2026/05** 🚀 Initial release of OpenSkill.
 
 ---
@@ -232,6 +233,41 @@ Without ever seeing ground-truth tests, the verifier reaches **80.5%** recall ag
 
 ## Citation
 
+Machine-readable citation metadata is available in [`CITATION.cff`](CITATION.cff). Official [EMNLP 2026 proceedings](https://aclanthology.org/2026.emnlp-main.1118/) BibTeX:
+
+```bibtex
+@inproceedings{yan-etal-2026-openskill,
+    title = "{O}pen{S}kill: Open-World Self-Evolution for {LLM} Agents",
+    author = "Yan, Zhiling  and
+      Song, Dingjie  and
+      Zhang, Hanrong  and
+      Liang, Wei  and
+      Zhang, Yuxuan  and
+      Dai, Yutong  and
+      He, Lifang  and
+      Yu, Philip S.  and
+      Xu, Ran  and
+      Li, Xiang  and
+      Sun, Lichao",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1118/",
+    doi = "10.18653/2026.emnlp-main.1118",
+    pages = "25602--25618",
+    ISBN = "979-8-89176-459-0"
+}
+```
+
+<details>
+<summary>arXiv preprint BibTeX</summary>
+
 ```bibtex
 @misc{yan2026openskillopenworldselfevolutionllm,
   title         = {OpenSkill: Open-World Self-Evolution for LLM Agents},
@@ -243,6 +279,8 @@ Without ever seeing ground-truth tests, the verifier reaches **80.5%** recall ag
   url           = {https://arxiv.org/abs/2606.06741}
 }
 ```
+
+</details>
 
 <details>
 <summary><h2>Authors &amp; Affiliations &nbsp;<sub>(click to expand)</sub></h2></summary>
